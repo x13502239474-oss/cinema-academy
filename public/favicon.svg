@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#070B14"/>
+  <rect x="34" y="34" width="444" height="444" rx="70" fill="none" stroke="#D4AF5F" stroke-width="6" stroke-opacity="0.55"/>
+  <!-- 35mm Film Strip Sprockets -->
+  <g fill="#D4AF5F" fill-opacity="0.4">
+    <rect x="64" y="96" width="20" height="28" rx="4"/>
+    <rect x="64" y="152" width="20" height="28" rx="4"/>
+    <rect x="64" y="208" width="20" height="28" rx="4"/>
+    <rect x="64" y="264" width="20" height="28" rx="4"/>
+    <rect x="64" y="320" width="20" height="28" rx="4"/>
+    <rect x="64" y="376" width="20" height="28" rx="4"/>
+    <rect x="428" y="96" width="20" height="28" rx="4"/>
+    <rect x="428" y="152" width="20" height="28" rx="4"/>
+    <rect x="428" y="208" width="20" height="28" rx="4"/>
+    <rect x="428" y="264" width="20" height="28" rx="4"/>
+    <rect x="428" y="320" width="20" height="28" rx="4"/>
+    <rect x="428" y="376" width="20" height="28" rx="4"/>
+  </g>
+  <!-- Aperture & Reel Emblem -->
+  <circle cx="256" cy="236" r="106" fill="#0D1422" stroke="#D4AF5F" stroke-width="8"/>
+  <circle cx="256" cy="236" r="76" fill="none" stroke="#F1F4F9" stroke-width="2.5" stroke-dasharray="10 8" stroke-opacity="0.6"/>
+  <circle cx="256" cy="236" r="24" fill="#D4AF5F"/>
+  <circle cx="256" cy="180" r="14" fill="#131D31" stroke="#D4AF5F" stroke-width="3"/>
+  <circle cx="306" cy="216" r="14" fill="#131D31" stroke="#D4AF5F" stroke-width="3"/>
+  <circle cx="288" cy="278" r="14" fill="#131D31" stroke="#D4AF5F" stroke-width="3"/>
+  <circle cx="224" cy="278" r="14" fill="#131D31" stroke="#D4AF5F" stroke-width="3"/>
+  <circle cx="206" cy="216" r="14" fill="#131D31" stroke="#D4AF5F" stroke-width="3"/>
+  <!-- Archival Typography -->
+  <text x="256" y="400" text-anchor="middle" fill="#F1F4F9" font-family="Georgia, serif" font-size="38" font-weight="700" letter-spacing="8">CINEMA</text>
+  <text x="256" y="434" text-anchor="middle" fill="#D4AF5F" font-family="sans-serif" font-size="18" letter-spacing="5">ACADEMY · 1895</text>
+</svg>
